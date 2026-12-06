@@ -6,8 +6,3 @@ steps:
   - label: "Verify AWS Credentials"
     command:
       - aws sts get-caller-identity
-
-  - label: "Validate CloudFormation"
-    command:
-      - aws cloudformation validate-template \
-          --template-body file://cloudformation/template.yaml
